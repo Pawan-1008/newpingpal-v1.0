@@ -1,0 +1,1 @@
+# newpingpal-v1.0
